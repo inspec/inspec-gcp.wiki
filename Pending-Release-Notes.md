@@ -1,4 +1,4 @@
-## New GCP Resources
+## New GCP Cloud Resources
 
 ## Improvements
 
